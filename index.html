@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ваш Юрист — Юридическая компания в Калининграде</title>
+    <meta name="description" content="Юридическая компания «Ваш Юрист» в Калининграде. Квалифицированная юридическая помощь физическим и юридическим лицам. Бесплатная консультация.">
+    <meta name="keywords" content="юрист Калининград, юридическая компания, юридические услуги, адвокат Калининград, консультация юриста">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="logo">
+                <span class="logo__icon">⚖</span>
+                <div class="logo__text">
+                    <span class="logo__title">Ваш Юрист</span>
+                    <span class="logo__subtitle">Калининград</span>
+                </div>
+            </a>
+            <nav class="nav">
+                <a href="#services">Услуги</a>
+                <a href="#about">О нас</a>
+                <a href="#advantages">Преимущества</a>
+                <a href="#cases">Кейсы</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <div class="header__contacts">
+                <a href="tel:+74012000000" class="header__phone">+7 (4012) 00-00-00</a>
+                <a href="#contacts" class="btn btn--primary">Консультация</a>
+            </div>
+            <button class="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <p class="hero__badge">Юридическая компания №1 в Калининграде</p>
+                    <h1 class="hero__title">Защитим ваши права <span>профессионально и до результата</span></h1>
+                    <p class="hero__lead">Более 15 лет опыта в гражданских, арбитражных и уголовных делах. Работаем с физическими и юридическими лицами по всей Калининградской области.</p>
+                    <div class="hero__actions">
+                        <a href="#contacts" class="btn btn--primary btn--lg">Бесплатная консультация</a>
+                        <a href="#services" class="btn btn--outline btn--lg">Наши услуги</a>
+                    </div>
+                    <ul class="hero__stats">
+                        <li><strong>15+</strong><span>лет опыта</span></li>
+                        <li><strong>2 400+</strong><span>выигранных дел</span></li>
+                        <li><strong>98%</strong><span>положительных решений</span></li>
+                    </ul>
+                </div>
+                <aside class="hero__card">
+                    <h3>Запишитесь на консультацию</h3>
+                    <p>Перезвоним в течение 15 минут и предложим решение вашей задачи.</p>
+                    <form class="form" data-form>
+                        <input type="text" name="name" placeholder="Ваше имя" required>
+                        <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+                        <select name="topic" required>
+                            <option value="" disabled selected>Тематика обращения</option>
+                            <option>Семейные споры</option>
+                            <option>Жилищные вопросы</option>
+                            <option>Трудовые споры</option>
+                            <option>Арбитраж</option>
+                            <option>Уголовное право</option>
+                            <option>Другое</option>
+                        </select>
+                        <button type="submit" class="btn btn--primary btn--block">Получить консультацию</button>
+                        <p class="form__note">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a>.</p>
+                    </form>
+                </aside>
+            </div>
+        </section>
+
+        <section class="section services" id="services">
+            <div class="container">
+                <div class="section__head">
+                    <p class="eyebrow">Наши услуги</p>
+                    <h2>Полный спектр юридической помощи</h2>
+                    <p class="section__lead">Сопровождаем дела от первичной консультации до исполнения судебного решения. Работаем со сложными ситуациями, где другие отказываются.</p>
+                </div>
+                <div class="services__grid">
+                    <article class="card">
+                        <div class="card__icon">👨‍👩‍👧</div>
+                        <h3>Семейное право</h3>
+                        <p>Развод, раздел имущества, алименты, определение порядка общения с детьми, лишение и восстановление родительских прав.</p>
+                        <a href="#contacts" class="card__link">Подробнее →</a>
+                    </article>
+                    <article class="card">
+                        <div class="card__icon">🏠</div>
+                        <h3>Жилищные споры</h3>
+                        <p>Споры с застройщиками, выселение, приватизация, сделки с недвижимостью, наследственные дела.</p>
+                        <a href="#contacts" class="card__link">Подробнее →</a>
+                    </article>
+                    <article class="card">
+                        <div class="card__icon">💼</div>
+                        <h3>Трудовое право</h3>
+                        <p>Незаконное увольнение, взыскание зарплаты, оформление трудовых отношений, защита от дискриминации.</p>
+                        <a href="#contacts" class="card__link">Подробнее →</a>
+                    </article>
+                    <article class="card">
+                        <div class="card__icon">⚖</div>
+                        <h3>Арбитражные споры</h3>
+                        <p>Взыскание задолженности, банкротство юридических лиц, корпоративные конфликты, налоговые споры.</p>
+                        <a href="#contacts" class="card__link">Подробнее →</a>
+                    </article>
+                    <article class="card">
+                        <div class="card__icon">🛡</div>
+                        <h3>Уголовное право</h3>
+                        <p>Защита на следствии и в суде, представительство потерпевших, обжалование приговоров, УДО.</p>
+                        <a href="#contacts" class="card__link">Подробнее →</a>
+                    </article>
+                    <article class="card">
+                        <div class="card__icon">📄</div>
+                        <h3>Сопровождение бизнеса</h3>
+                        <p>Регистрация и ликвидация компаний, договорная работа, абонентское обслуживание, защита интересов в суде.</p>
+                        <a href="#contacts" class="card__link">Подробнее →</a>
+                    </article>
+                    <article class="card">
+                        <div class="card__icon">🚗</div>
+                        <h3>Автоюрист</h3>
+                        <p>Возврат прав, оспаривание ДТП, споры со страховыми, возмещение ущерба после аварии.</p>
+                        <a href="#contacts" class="card__link">Подробнее →</a>
+                    </article>
+                    <article class="card">
+                        <div class="card__icon">🏛</div>
+                        <h3>Споры с госорганами</h3>
+                        <p>Обжалование действий чиновников, налоговые проверки, миграционные вопросы, защита в КоАП.</p>
+                        <a href="#contacts" class="card__link">Подробнее →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section about" id="about">
+            <div class="container about__container">
+                <div class="about__text">
+                    <p class="eyebrow">О компании</p>
+                    <h2>«Ваш Юрист» — команда практикующих специалистов в самом западном регионе России</h2>
+                    <p>С 2010 года мы помогаем жителям и предпринимателям Калининградской области решать самые сложные юридические задачи. Наш офис находится в центре Калининграда, на Ленинском проспекте, а филиалы — в Светлогорске и Советске.</p>
+                    <p>В команде — 12 юристов и адвокатов с профильным образованием. Каждый специализируется на своём направлении: от семейных дел до арбитража и защиты по уголовным статьям.</p>
+                    <p>Мы заключаем письменный договор, фиксируем стоимость до начала работы и сопровождаем дело до результата. Если суд проигран по нашей вине — возвращаем гонорар.</p>
+                    <a href="#contacts" class="btn btn--primary">Записаться на встречу</a>
+                </div>
+                <div class="about__media">
+                    <div class="about__photo" aria-hidden="true">
+                        <div class="about__badge">
+                            <strong>15+</strong>
+                            <span>лет на рынке Калининграда</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section advantages" id="advantages">
+            <div class="container">
+                <div class="section__head section__head--center">
+                    <p class="eyebrow">Почему выбирают нас</p>
+                    <h2>Гарантии и принципы работы</h2>
+                </div>
+                <div class="advantages__grid">
+                    <div class="advantage">
+                        <span class="advantage__num">01</span>
+                        <h3>Бесплатная консультация</h3>
+                        <p>Первая встреча — без оплаты. Оцениваем перспективы и предлагаем варианты решения.</p>
+                    </div>
+                    <div class="advantage">
+                        <span class="advantage__num">02</span>
+                        <h3>Фиксированная цена</h3>
+                        <p>Стоимость прописана в договоре. Никаких скрытых доплат и сюрпризов в процессе.</p>
+                    </div>
+                    <div class="advantage">
+                        <span class="advantage__num">03</span>
+                        <h3>Работаем до результата</h3>
+                        <p>Берёмся за дело только если уверены в положительном исходе. Сопровождаем до исполнения.</p>
+                    </div>
+                    <div class="advantage">
+                        <span class="advantage__num">04</span>
+                        <h3>Конфиденциальность</h3>
+                        <p>Адвокатская тайна гарантирована законом и нашим внутренним регламентом.</p>
+                    </div>
+                    <div class="advantage">
+                        <span class="advantage__num">05</span>
+                        <h3>Опыт 15+ лет</h3>
+                        <p>Более 2 400 выигранных дел в судах Калининградской области и за её пределами.</p>
+                    </div>
+                    <div class="advantage">
+                        <span class="advantage__num">06</span>
+                        <h3>Гарантия возврата</h3>
+                        <p>Если проиграем дело по нашей вине — вернём оплаченный гонорар в полном объёме.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section cases" id="cases">
+            <div class="container">
+                <div class="section__head">
+                    <p class="eyebrow">Наши кейсы</p>
+                    <h2>Реальные дела наших клиентов</h2>
+                </div>
+                <div class="cases__grid">
+                    <article class="case">
+                        <header class="case__head">
+                            <span class="case__tag">Жилищное право</span>
+                            <span class="case__sum">4,2 млн ₽</span>
+                        </header>
+                        <h3>Взыскали неустойку с застройщика ЖК «Прибрежный»</h3>
+                        <p>Клиент получил квартиру на 14 месяцев позже срока. В досудебном порядке застройщик предлагал 180 тыс. ₽. В суде первой инстанции взыскано 4,2 млн ₽ с учётом штрафа и компенсации морального вреда.</p>
+                    </article>
+                    <article class="case">
+                        <header class="case__head">
+                            <span class="case__tag">Семейное право</span>
+                            <span class="case__sum">Дело выиграно</span>
+                        </header>
+                        <h3>Сохранили за матерью право проживания с детьми</h3>
+                        <p>Бывший супруг пытался определить место жительства двух несовершеннолетних детей с собой. Собрали доказательства, провели работу с органами опеки — суд оставил детей с матерью.</p>
+                    </article>
+                    <article class="case">
+                        <header class="case__head">
+                            <span class="case__tag">Арбитраж</span>
+                            <span class="case__sum">11,8 млн ₽</span>
+                        </header>
+                        <h3>Взыскали долг с контрагента из Литвы</h3>
+                        <p>Калининградская транспортная компания не получила оплату за услуги в течение года. Через арбитраж и международное взаимодействие добились взыскания всей суммы плюс процентов.</p>
+                    </article>
+                    <article class="case">
+                        <header class="case__head">
+                            <span class="case__tag">Уголовное право</span>
+                            <span class="case__sum">Оправдательный приговор</span>
+                        </header>
+                        <h3>Полное оправдание по ст. 159 УК РФ</h3>
+                        <p>Предпринимателю грозило до 6 лет лишения свободы по обвинению в мошенничестве. Доказали отсутствие умысла, дело прекращено за отсутствием состава преступления.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section reviews">
+            <div class="container">
+                <div class="section__head section__head--center">
+                    <p class="eyebrow">Отзывы клиентов</p>
+                    <h2>Нам доверяют</h2>
+                </div>
+                <div class="reviews__grid">
+                    <blockquote class="review">
+                        <p>«Обратилась после ДТП — страховая отказалась платить. Юристы «Вашего Юриста» взыскали с виновника и страховой всю сумму ремонта плюс моральный вред. Спасибо огромное!»</p>
+                        <footer><strong>Елена К.</strong><span>Калининград</span></footer>
+                    </blockquote>
+                    <blockquote class="review">
+                        <p>«Развод проходил тяжело, был спор о детях и квартире. Юрист грамотно выстроил защиту, всё решилось в мою пользу за 4 месяца. Рекомендую без преувеличения.»</p>
+                        <footer><strong>Андрей М.</strong><span>Светлогорск</span></footer>
+                    </blockquote>
+                    <blockquote class="review">
+                        <p>«Сопровождают мой бизнес уже третий год. Договоры, проверки, споры с поставщиками — всё под контролем. Сэкономили мне нервы и не один миллион рублей.»</p>
+                        <footer><strong>Сергей Л.</strong><span>ИП, Калининград</span></footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <section class="section pricing">
+            <div class="container">
+                <div class="section__head section__head--center">
+                    <p class="eyebrow">Стоимость услуг</p>
+                    <h2>Прозрачные цены</h2>
+                    <p class="section__lead">Указаны базовые тарифы. Окончательная стоимость рассчитывается индивидуально после консультации.</p>
+                </div>
+                <div class="pricing__grid">
+                    <div class="price-card">
+                        <h3>Консультация</h3>
+                        <div class="price-card__value">от <strong>0 ₽</strong></div>
+                        <ul>
+                            <li>Первая встреча — бесплатно</li>
+                            <li>Устная консультация — от 1 500 ₽</li>
+                            <li>Письменное заключение — от 5 000 ₽</li>
+                        </ul>
+                    </div>
+                    <div class="price-card price-card--featured">
+                        <h3>Ведение дела в суде</h3>
+                        <div class="price-card__value">от <strong>25 000 ₽</strong></div>
+                        <ul>
+                            <li>Анализ документов и стратегия</li>
+                            <li>Составление исковых заявлений</li>
+                            <li>Представительство в суде</li>
+                            <li>Сопровождение исполнения</li>
+                        </ul>
+                    </div>
+                    <div class="price-card">
+                        <h3>Абонентское обслуживание</h3>
+                        <div class="price-card__value">от <strong>30 000 ₽/мес</strong></div>
+                        <ul>
+                            <li>Консультации без ограничений</li>
+                            <li>Проверка и подготовка договоров</li>
+                            <li>Сопровождение сделок</li>
+                            <li>Представительство в судах</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contacts" id="contacts">
+            <div class="container contacts__container">
+                <div class="contacts__info">
+                    <p class="eyebrow">Контакты</p>
+                    <h2>Запишитесь на консультацию</h2>
+                    <p>Приходите в офис или оставьте заявку — перезвоним в течение 15 минут и подберём удобное время.</p>
+                    <ul class="contacts__list">
+                        <li>
+                            <span class="contacts__label">Адрес</span>
+                            <a href="https://yandex.ru/maps/?text=Калининград,%20Ленинский%20проспект%2030">г. Калининград, Ленинский проспект, 30, офис 412</a>
+                        </li>
+                        <li>
+                            <span class="contacts__label">Телефон</span>
+                            <a href="tel:+74012000000">+7 (4012) 00-00-00</a>
+                        </li>
+                        <li>
+                            <span class="contacts__label">WhatsApp / Telegram</span>
+                            <a href="tel:+79110000000">+7 (911) 000-00-00</a>
+                        </li>
+                        <li>
+                            <span class="contacts__label">E-mail</span>
+                            <a href="mailto:info@vash-yurist39.ru">info@vash-yurist39.ru</a>
+                        </li>
+                        <li>
+                            <span class="contacts__label">Часы работы</span>
+                            <span>Пн–Пт 9:00–19:00, Сб 10:00–15:00</span>
+                        </li>
+                    </ul>
+                </div>
+                <form class="form form--card" data-form>
+                    <h3>Оставить заявку</h3>
+                    <input type="text" name="name" placeholder="Ваше имя" required>
+                    <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+                    <input type="email" name="email" placeholder="E-mail (необязательно)">
+                    <textarea name="message" placeholder="Опишите ситуацию" rows="4"></textarea>
+                    <button type="submit" class="btn btn--primary btn--block">Отправить заявку</button>
+                    <p class="form__note">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a>.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div>
+                <a href="#" class="logo logo--light">
+                    <span class="logo__icon">⚖</span>
+                    <div class="logo__text">
+                        <span class="logo__title">Ваш Юрист</span>
+                        <span class="logo__subtitle">Калининград</span>
+                    </div>
+                </a>
+                <p class="footer__about">Юридическая компания, помогающая жителям и бизнесу Калининградской области с 2010 года.</p>
+            </div>
+            <div>
+                <h4>Услуги</h4>
+                <ul>
+                    <li><a href="#services">Семейное право</a></li>
+                    <li><a href="#services">Жилищные споры</a></li>
+                    <li><a href="#services">Арбитраж</a></li>
+                    <li><a href="#services">Уголовное право</a></li>
+                    <li><a href="#services">Автоюрист</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Компания</h4>
+                <ul>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#cases">Кейсы</a></li>
+                    <li><a href="#advantages">Преимущества</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <ul>
+                    <li>Ленинский пр-т, 30, оф. 412</li>
+                    <li><a href="tel:+74012000000">+7 (4012) 00-00-00</a></li>
+                    <li><a href="mailto:info@vash-yurist39.ru">info@vash-yurist39.ru</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom container">
+            <span>© 2010–2026 «Ваш Юрист», Калининград. Все права защищены.</span>
+            <a href="#">Политика конфиденциальности</a>
+        </div>
+    </footer>
+
+    <div class="toast" data-toast hidden>
+        <strong>Заявка отправлена!</strong>
+        <span>Мы свяжемся с вами в ближайшее время.</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
